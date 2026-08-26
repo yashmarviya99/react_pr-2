@@ -2,7 +2,7 @@ import React from "react";
 import Header from "../Components/Header";
 import PrimaryButton from "../Components/PrimaryButton";
 import { useNavigate } from "react-router-dom";
-import Footer from "../Components/footer";
+import Footer from "../Components/Footer";
 
 const Home = () => {
   const navigate = useNavigate();
@@ -27,7 +27,7 @@ const Home = () => {
         {/* Profile Image */}
         <div className="flex-shrink-0 overflow-hidden rounded-2xl shadow-lg transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:ring-4 hover:ring-blue-400 hover:ring-opacity-50">
           <img
-            src="Yash.jpeg"
+            src="Yash.png"
             alt="Yash Marviya"
             className="rounded-2xl shadow-xl w-40 sm:w-48 md:w-56 lg:w-72 xl:w-80 transition duration-300 hover:scale-105 hover:shadow-2xl hover:rotate-1"
           />

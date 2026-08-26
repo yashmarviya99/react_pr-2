@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import Header from "../Components/Header";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import Footer from "../Components/footer";
+import Footer from "../Components/Footer";
 
 const About = () => {
   useEffect(() => {
@@ -11,7 +11,7 @@ const About = () => {
 
   return (
     /* 1. We change this container */
-    <div className="flex flex-col min-h-screen container mx-auto bg-white">
+    <div className="flex flex-col min-h-screen bg-white">
       <Header />
       
       {/* 2. flex-grow pushes the footer down if content is too short */}

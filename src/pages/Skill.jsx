@@ -16,7 +16,7 @@ import {
   SiC,
   SiCplusplus,
 } from "react-icons/si";
-import Footer from "../Components/footer";
+import Footer from "../Components/Footer";
 
 const skills = [
   { name: "HTML", icon: <FaHtml5 className="text-orange-500" /> },
@@ -36,7 +36,7 @@ const skills = [
 const Skills = () => {
   return (
     /* 1. Outer wrapper establishes a min-height flex column layout */
-    <div className="flex flex-col min-h-screen container mx-auto bg-gray-100">
+    <div className="flex flex-col min-h-screen bg-gray-100">
       <Header />
       
       {/* 2. flex-grow pushes footer down while allowing full content height */}

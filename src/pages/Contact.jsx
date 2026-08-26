@@ -7,12 +7,12 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 import { FaPhone } from "react-icons/fa6";
-import Footer from "../Components/footer";
+import Footer from "../Components/Footer";
 
 const Contact = () => {
   return (
     /* 1. Outer wrapper establishes a min-height flex column layout */
-    <div className="flex flex-col min-h-screen container mx-auto bg-gray-100">
+    <div className="flex flex-col min-h-screen bg-gray-100">
       <Header />
 
       {/* 2. flex-grow handles content layout effortlessly without compression */}
@@ -41,7 +41,7 @@ const Contact = () => {
             {/* Phone */}
             <div className="flex items-center gap-4 text-gray-800">
               <FaPhone className="text-blue-600 text-2xl" />
-              <span className="text-lg font-medium">+91 92271 *****</span>
+              <span className="text-lg font-medium">+91 9227123950</span>
             </div>
 
             {/* Location */}
